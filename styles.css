@@ -2414,3 +2414,8 @@ ul.inq-tels { display: grid; gap: 10px; margin: 0 0 var(--s-2); padding: 0; list
 
 /* Badge specs: full-width row for the fitting note */
 .pd-specs .wide { grid-column: 1 / -1; }
+
+/* Footer credit */
+.footer-base .credit a { text-decoration: underline; text-underline-offset: 3px; }
+.footer-base .credit a:hover { color: var(--text); }
+.footer-base > p:first-child { white-space: normal; }
