@@ -2419,3 +2419,14 @@ ul.inq-tels { display: grid; gap: 10px; margin: 0 0 var(--s-2); padding: 0; list
 .footer-base .credit a { text-decoration: underline; text-underline-offset: 3px; }
 .footer-base .credit a:hover { color: var(--text); }
 .footer-base > p:first-child { white-space: normal; }
+
+/* OEM label examples (service page + home) */
+.oem-ex .ex-grid { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s-2); grid-template-columns: repeat(2, 1fr); }
+.oem-ex .ex-fig { margin: 0; }
+.oem-ex .ex-fig .pic { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; }
+.oem-ex figcaption { padding: var(--s-2); font-size: 12px; line-height: 1.4; color: var(--muted); }
+.oem-ex .ex-note { text-align: center; margin: var(--s-3) auto 0; max-width: none; }
+.oem-ex .ex-lead { max-width: 56ch; margin: var(--s-2) auto 0; }
+.oem-ex .ex-cta { display: flex; justify-content: center; margin-top: var(--s-6); }
+@media (min-width: 700px) { .oem-ex .ex-grid { gap: var(--s-3); } .oem-ex figcaption { font-size: 13px; padding: var(--s-2) var(--s-3); } }
+@media (min-width: 1000px) { .oem-ex .ex-grid { grid-template-columns: repeat(4, 1fr); } }
