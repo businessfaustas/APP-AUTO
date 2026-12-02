@@ -2430,3 +2430,5 @@ ul.inq-tels { display: grid; gap: 10px; margin: 0 0 var(--s-2); padding: 0; list
 .oem-ex .ex-cta { display: flex; justify-content: center; margin-top: var(--s-6); }
 @media (min-width: 700px) { .oem-ex .ex-grid { gap: var(--s-3); } .oem-ex figcaption { font-size: 13px; padding: var(--s-2) var(--s-3); } }
 @media (min-width: 1000px) { .oem-ex .ex-grid { grid-template-columns: repeat(4, 1fr); } }
+.oem-ex .ex-rule { max-width: 52ch; margin: var(--s-3) auto 0; padding: var(--s-1) var(--s-3); border-left: 3px solid var(--accent); text-align: left; color: var(--text); }
+.oem-ex .ex-rule b { font-weight: 700; }
