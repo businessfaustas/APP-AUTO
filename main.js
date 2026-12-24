@@ -893,3 +893,45 @@ const FORM_ENDPOINT = 'https://api.web3forms.com/submit';
     else { render(); if (params.get('cancelled')) st.textContent = T('tCancelled'); }
   }
 })();
+
+/* ---------------------------------------------------------------- redesign: hero car switcher + service lineup tabs */
+(() => {
+  const hero = document.querySelector('[data-rx]');
+  if (hero) {
+    const cars = [...hero.querySelectorAll('[data-rx-car]')], picks = [...hero.querySelectorAll('[data-rx-pick]')];
+    let cur = 0, timer = 0;
+    const show = (i) => {
+      cur = i;
+      cars.forEach((c, n) => { if (n === i) c.loading = 'eager'; c.classList.toggle('is-on', n === i); c.setAttribute('aria-hidden', n === i ? 'false' : 'true'); });
+      picks.forEach((p, n) => p.setAttribute('aria-pressed', n === i ? 'true' : 'false'));
+    };
+    const stop = () => { clearInterval(timer); timer = 0; };
+    picks.forEach((p, i) => p.addEventListener('click', () => { stop(); show(i); }));
+    // gentle auto-switch until the visitor touches the hero; never with reduced motion
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      timer = setInterval(() => { if (!document.hidden) show((cur + 1) % cars.length); }, 5500);
+      hero.addEventListener('pointerdown', stop, { once: true });
+      hero.addEventListener('focusin', stop, { once: true });
+    }
+    show(0);
+  }
+  document.querySelectorAll('[data-rx-tabs]').forEach((box) => {
+    const tabs = [...box.querySelectorAll('[role="tab"]')];
+    const select = (i, focus) => {
+      tabs.forEach((t, n) => {
+        const on = n === i;
+        t.setAttribute('aria-selected', on ? 'true' : 'false'); t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).classList.toggle('is-on', on);
+      });
+      if (focus) tabs[i].focus();
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => select(i));
+      t.addEventListener('keydown', (e) => {
+        const k = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+        if (k === undefined) return;
+        e.preventDefault(); select((k + tabs.length) % tabs.length, true);
+      });
+    });
+  });
+})();
