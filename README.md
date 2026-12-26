@@ -74,7 +74,7 @@ While `reviews` is empty, the home page review section stays hidden.
 - The AP mark is inline SVG in every page (header, footer, loader), traced from the supplied logo. `images/mark.svg` is the browser-tab icon; `favicon.png` and `apple-touch-icon.png` are rendered from it. `images/logo.png` (old wordmark) is no longer used. `og.jpg` is the social share image.
 - Every image uses the same `.pic` style: same fit, same light `saturate(.95) contrast(1.05)` filter, with the ratio set per slot.
 
-AI-generated or AI-rendered images (studio shots on white, the top view, "ChatGPT Image…", "Gemini…") are kept in `originals/` but deliberately not used. The site shows evidence of real work only.
+AI-rendered material: the top-view Challenger on the home page (`images/mix/challenger-top.webp`) is a studio render of a real job, cut out from `originals/Create_top_view_car_image…`. All other pictures on the home page are photos from the workshop with a darkened background. Everything on the Work page is an unedited photo.
 
 To add photos, upload them to `images/originals/`. The web versions are made from those files: name the source file and the slot, and they get resized into `images/web/<name>-<width>.jpg`.
 
@@ -211,3 +211,12 @@ With "reduce motion" switched on in the operating system, nothing pins or loops,
 The current look is the last block in `styles.css` ("REDESIGN"): red light-box stage, cut-corner panels, red-dot labels. Home page parts: hero car switcher (`data-rx`), service lineup tabs (`data-rx-tabs`), both driven by the last block in `main.js`. To add a hero car, add a cut-out image to `.rx-cars` and a matching `.rx-pick` button in `lt/index.html` and `en/index.html`.
 
 The later "REFINEMENT" block in `styles.css` sets the final look: Archivo (self-hosted in `fonts/`, OFL licence; wide cut for headings, normal for text), straight edges, no drawn icons. The header uses `images/logo-word.webp` next to the AP symbol.
+
+## Current design ("mix")
+
+The last block of `styles.css` ("MIX") sets the look of the whole site: light concrete ground, dark photo sections, Instrument Sans (self-hosted, `fonts/instrument-*.woff2`), red for actions and blue from the stripes.
+
+- `.mx-*` classes belong to the home page. `.mx-cv` is the curved shoulder between a light and a dark section: `ul`/`ur`/`dl` = position, `k`/`l` = dark or light, `in` = drawn inside the section.
+- Colours come from `--bg`, `--ink`, `--muted` and `--line`. The page is light by default; dark components set the same variables again in one rule.
+- The home hero car rolls along its stripes on scroll (`data-mx-hero` in `main.js`). There are no scroll fade-ins.
+- The earlier home sections (360 spin, Demon drive-in, stripes, process) were removed from the page. Their frames (`images/spin-orbit`, `drive-dark`, `stripes-studio`), CSS and JS are still in the repository.

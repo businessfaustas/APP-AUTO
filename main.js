@@ -896,24 +896,14 @@ const FORM_ENDPOINT = 'https://api.web3forms.com/submit';
 
 /* ---------------------------------------------------------------- redesign: hero car switcher + service lineup tabs */
 (() => {
-  const hero = document.querySelector('[data-rx]');
-  if (hero) {
-    const cars = [...hero.querySelectorAll('[data-rx-car]')], picks = [...hero.querySelectorAll('[data-rx-pick]')];
-    let cur = 0, timer = 0;
-    const show = (i) => {
-      cur = i;
-      cars.forEach((c, n) => { if (n === i) c.loading = 'eager'; c.classList.toggle('is-on', n === i); c.setAttribute('aria-hidden', n === i ? 'false' : 'true'); });
-      picks.forEach((p, n) => p.setAttribute('aria-pressed', n === i ? 'true' : 'false'));
-    };
-    const stop = () => { clearInterval(timer); timer = 0; };
-    picks.forEach((p, i) => p.addEventListener('click', () => { stop(); show(i); }));
-    // gentle auto-switch until the visitor touches the hero; never with reduced motion
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      timer = setInterval(() => { if (!document.hidden) show((cur + 1) % cars.length); }, 5500);
-      hero.addEventListener('pointerdown', stop, { once: true });
-      hero.addEventListener('focusin', stop, { once: true });
-    }
-    show(0);
+  // Home hero: the car rolls along its own stripes as the page scrolls.
+  const mx = document.querySelector('[data-mx-hero]');
+  if (mx && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let tick = 0;
+    addEventListener('scroll', () => {
+      if (tick) return;
+      tick = requestAnimationFrame(() => { tick = 0; mx.style.setProperty('--dr', (Math.min(1, scrollY / mx.offsetHeight) * 62).toFixed(2) + '%'); });
+    }, { passive: true });
   }
   document.querySelectorAll('[data-rx-tabs]').forEach((box) => {
     const tabs = [...box.querySelectorAll('[role="tab"]')];
