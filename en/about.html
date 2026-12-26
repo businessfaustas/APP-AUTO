@@ -20,10 +20,8 @@
   <link rel="icon" type="image/svg+xml" href="../images/mark.svg">
   <link rel="icon" type="image/png" href="../images/favicon.png">
   <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300..900&display=swap">
-  <link rel="stylesheet" href="../styles.css?v=952c7aced8">
+  <link rel="preload" href="../fonts/archivo-wide-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css?v=c390c98cce">
   <script>(function(d){d.classList.add('js');var m='none';try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches){m=sessionStorage.getItem('ap-intro')?'short':'full';sessionStorage.setItem('ap-intro','1')}}catch(e){m='short'}d.setAttribute('data-loader',m)})(document.documentElement)</script>
   <script src="../main.js?v=7c9fc4ace7" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://autaplate.com/en/"},{"@type":"ListItem","position":2,"name":"About the workshop","item":"https://autaplate.com/en/about"}]}</script>
@@ -35,7 +33,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header" data-header>
   <div class="wrap header-inner">
-        <a class="brand" href="index.html" aria-label="AUTAPLATE — home"><svg class="mark brand-mark" viewBox="335 636 1340 664" aria-hidden="true" focusable="false"><path class="m-a" pathLength="1" d="M340 1294 L830 642 L1003 642 L1100 893 L907 893 L885 835 L551 1294 Z"/><path class="m-a m-a2" pathLength="1" d="M992 1121 L1186 1121 L1256 1294 L1053 1294 Z"/><path class="m-p" d="M1056 642 L1460 642 C1600 645 1668 730 1668 840 C1668 965 1560 1076 1405 1076 L768 1076 L872 937 L1400 937 C1450 935 1484 905 1484 858 C1484 815 1455 792 1420 792 L1112 792 Z"/></svg></a>
+        <a class="brand" href="index.html" aria-label="AUTAPLATE — home"><svg class="mark brand-mark" viewBox="335 636 1340 664" aria-hidden="true" focusable="false"><path class="m-a" pathLength="1" d="M340 1294 L830 642 L1003 642 L1100 893 L907 893 L885 835 L551 1294 Z"/><path class="m-a m-a2" pathLength="1" d="M992 1121 L1186 1121 L1256 1294 L1053 1294 Z"/><path class="m-p" d="M1056 642 L1460 642 C1600 645 1668 730 1668 840 C1668 965 1560 1076 1405 1076 L768 1076 L872 937 L1400 937 C1450 935 1484 905 1484 858 C1484 815 1455 792 1420 792 L1112 792 Z"/></svg><img class="brand-logo" src="../images/logo-word.webp" alt="" width="480" height="132" decoding="async"></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>Menu</button>
     <nav class="site-nav" id="site-nav" aria-label="Main">
       <ul class="nav-list"><li><a href="services.html">Services</a></li><li><a href="shop.html">Emblems</a></li><li><a href="work.html">Work</a></li><li><a href="about.html" aria-current="page">About</a></li><li><a href="contact.html">Contact</a></li></ul>
@@ -50,7 +48,6 @@
 <main id="main" tabindex="-1">
 
 <section class="ab-hero" data-par aria-labelledby="h1">
-  <span class="ab-word" aria-hidden="true">KLAIPĖDA</span>
   <div class="wrap ab-grid">
     <div class="ab-copy">
       <p class="eyebrow eyebrow-accent" data-reveal>ABOUT — KLAIPĖDA</p>
@@ -60,7 +57,7 @@
     </div>
     <figure class="ab-media" data-reveal aria-hidden="true"><span class="ab-media-in"><img class="pic" style="--ar:4/5" src="../images/web/shelby-workshop-1200.jpg" srcset="../images/web/shelby-workshop-600.jpg 600w, ../images/web/shelby-workshop-1200.jpg 1200w, ../images/web/shelby-workshop-1920.jpg 1920w" sizes="(min-width: 900px) 42vw, 100vw" width="1200" height="675" alt="White Shelby GT500 with stripes in the workshop" fetchpriority="high" decoding="async"></span><span class="ab-media-tag">AUTAPLATE · KLAIPĖDA</span></figure>
   </div>
-  <div class="wrap"><ul class="ab-facts"><li data-reveal style="--d:300ms"><span class="ab-sym ab-geo" aria-hidden="true"><i></i><span>55.7°N <br>21.1°E</span></span><span class="ab-fact"><b>Klaipėda</b><small>Lithuania</small></span></li><li data-reveal style="--d:390ms"><span class="ab-sym ab-swatch" aria-hidden="true"><i></i><i></i><i></i></span><span class="ab-fact"><b>ORAFOL</b><small>cast film</small></span></li><li data-reveal style="--d:480ms"><span class="ab-sym ab-stamp" aria-hidden="true"><b>€</b></span><span class="ab-fact"><b>Written price</b><small>before work starts</small></span></li><li data-reveal style="--d:570ms"><span class="ab-sym ab-flap" aria-hidden="true"><b>2</b><b>3</b></span><span class="ab-fact"><b>Jobs</b><small>in the gallery</small></span></li></ul></div>
+  <div class="wrap"><ul class="ab-facts"><li data-reveal style="--d:300ms"><span class="ab-fact"><b>Klaipėda</b><small>Lithuania</small></span></li><li data-reveal style="--d:390ms"><span class="ab-fact"><b>ORAFOL</b><small>cast film</small></span></li><li data-reveal style="--d:480ms"><span class="ab-fact"><b>Written price</b><small>before work starts</small></span></li><li data-reveal style="--d:570ms"><span class="ab-fact"><b>23 jobs</b><small>in the gallery</small></span></li></ul></div>
 </section>
 
 <section class="section ab-say" data-say aria-label="Why us">

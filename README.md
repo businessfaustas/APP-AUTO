@@ -209,3 +209,5 @@ With "reduce motion" switched on in the operating system, nothing pins or loops,
 
 ## Design (redesign layer)
 The current look is the last block in `styles.css` ("REDESIGN"): red light-box stage, cut-corner panels, red-dot labels. Home page parts: hero car switcher (`data-rx`), service lineup tabs (`data-rx-tabs`), both driven by the last block in `main.js`. To add a hero car, add a cut-out image to `.rx-cars` and a matching `.rx-pick` button in `lt/index.html` and `en/index.html`.
+
+The later "REFINEMENT" block in `styles.css` sets the final look: Archivo (self-hosted in `fonts/`, OFL licence; wide cut for headings, normal for text), straight edges, no drawn icons. The header uses `images/logo-word.webp` next to the AP symbol.
