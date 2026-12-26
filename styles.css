@@ -2889,3 +2889,4 @@ section:has(+ .inquiry) { padding-bottom: calc(var(--tab) + clamp(44px, 5vw, 72p
 .brand-logo { height: 42px !important; } .footer-logo img { width: auto; height: 48px; }
 @media (max-width: 420px) { .brand-logo { height: 38px !important; } }
 body:has(.nf-main) { --bg: #0B0C0E; --ink: #F6F6F6; --muted: #B3B5BD; background: #0B0C0E; color: #F6F6F6; } .nf-main .btn-accent:hover { background: #fff; color: #0B0B0C; } .nf-main .nf-code { color: #FF3B40; }
+.brand-logo { width: auto !important; max-width: none; aspect-ratio: 480 / 132; flex: none; }
