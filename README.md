@@ -71,7 +71,7 @@ While `reviews` is empty, the home page review section stays hidden.
 
 - `images/originals/` holds the photos as uploaded. They are never linked from the pages.
 - `images/web/` holds the web versions: each photo at up to three widths (600 / 1200 / 2000 px), rotated upright, with metadata removed.
-- The AP mark is inline SVG in every page (header, footer, loader), traced from the supplied logo. `images/mark.svg` is the browser-tab icon; `favicon.png` and `apple-touch-icon.png` are rendered from it. `images/logo.png` (old wordmark) is no longer used. `og.jpg` is the social share image.
+- The header and footer show the AUTAPLATE lettering only (`images/logo-word.webp`). The AP mark is inline SVG in the loader, traced from the supplied logo. `images/mark.svg` is the browser-tab icon; `favicon.png` and `apple-touch-icon.png` are rendered from it. `images/logo.png` (old wordmark) is no longer used. `og.jpg` is the social share image.
 - Every image uses the same `.pic` style: same fit, same light `saturate(.95) contrast(1.05)` filter, with the ratio set per slot.
 
 AI-rendered material: the top-view Challenger on the home page (`images/mix/challenger-top.webp`) is a studio render of a real job, cut out from `originals/Create_top_view_car_image…`. All other pictures on the home page are photos from the workshop with a darkened background. Everything on the Work page is an unedited photo.

@@ -2886,3 +2886,6 @@ section:has(+ .inquiry) { padding-bottom: calc(var(--tab) + clamp(44px, 5vw, 72p
 @media (min-width: 900px) and (max-width: 1240px) { .mx-blue > a { display: none; } }
 @media (min-width: 1650px) { .mx-emi { grid-template-columns: repeat(4, minmax(0, 1fr)); } .mx-emi li:nth-child(-n+8) { display: block; } .mx-emi li:nth-child(4) span { padding-left: 18px; } .mx-emi li:nth-child(5) span { padding-left: 98px; } }
 @media (min-width: 2150px) { .mx-emi { grid-template-columns: repeat(5, minmax(0, 1fr)); } .mx-emi li:nth-child(n) { display: block; } .mx-emi li:nth-child(5) span { padding-left: 18px; } .mx-emi li:nth-child(6) span { padding-left: 98px; } }
+.brand-logo { height: 42px !important; } .footer-logo img { width: auto; height: 48px; }
+@media (max-width: 420px) { .brand-logo { height: 38px !important; } }
+body:has(.nf-main) { --bg: #0B0C0E; --ink: #F6F6F6; --muted: #B3B5BD; background: #0B0C0E; color: #F6F6F6; } .nf-main .btn-accent:hover { background: #fff; color: #0B0B0C; } .nf-main .nf-code { color: #FF3B40; }
