@@ -2890,3 +2890,15 @@ section:has(+ .inquiry) { padding-bottom: calc(var(--tab) + clamp(44px, 5vw, 72p
 @media (max-width: 420px) { .brand-logo { height: 38px !important; } }
 body:has(.nf-main) { --bg: #0B0C0E; --ink: #F6F6F6; --muted: #B3B5BD; background: #0B0C0E; color: #F6F6F6; } .nf-main .btn-accent:hover { background: #fff; color: #0B0B0C; } .nf-main .nf-code { color: #FF3B40; }
 .brand-logo { width: auto !important; max-width: none; aspect-ratio: 480 / 132; flex: none; }
+
+/* emission label page */
+.ec p { max-width: 58ch; margin: 18px 0 0; font-size: 18px; line-height: 1.6; } .ec h3 { margin: 0; font: 600 21px/1.25 var(--f-body); }
+.ec .h2 { max-width: 16ch; } .ec-two { display: grid; gap: 48px; }
+.ec-who { align-self: end; border-top: 1px solid rgba(11,11,12,.3); padding-top: 20px; } .ec-who p { margin-top: 10px; }
+.ec-dk { --bg: #0B0C0E; --ink: #F6F6F6; --muted: #B3B5BD; --line: rgba(255,255,255,.2); position: relative; background: var(--dk); color: #fff; margin-top: var(--tab); } .ec-dk p { color: #D5D6DB; }
+.ec-read { display: grid; gap: 36px; } .ec-img img { width: 100%; height: auto; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 60px), calc(100% - 60px) 100%, 0 100%); }
+.ec dl { margin: 26px 0 0; } .ec dl div { display: grid; grid-template-columns: minmax(0, 9.5em) minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid var(--line); font-size: 17px; } .ec dt { font-weight: 600; } .ec dd { margin: 0; color: #D5D6DB; }
+.ec-list { list-style: none; padding: 0; margin: 24px 0 0; } .ec-list li { padding: 14px 0; border-top: 1px solid rgba(11,11,12,.25); font-size: 18px; font-weight: 600; } .ec-types span { display: block; margin-top: 3px; font-weight: 400; color: var(--muted); }
+.ec-order ol { list-style: none; counter-reset: s; padding: 0; margin: 36px 0 34px; display: grid; gap: 26px; } .ec-order li { counter-increment: s; border-top: 1px solid rgba(11,11,12,.3); padding-top: 16px; } .ec-order li h3::before { content: counter(s) ". "; } .ec-order li p { margin-top: 8px; font-size: 17px; }
+@media (min-width: 900px) { .ec-two { grid-template-columns: 1fr 1fr; gap: 7vw; } .ec-read { grid-template-columns: 1fr 1fr; gap: 6vw; align-items: center; } .ec-order ol { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 1081px) { .nav-list { gap: 24px; } .nav-list a { white-space: nowrap; } } @media (min-width: 1081px) and (max-width: 1400px) { .site-header .tel { display: none; } .nav-list { gap: 18px; } .nav-list a { font-size: 16px; } }
