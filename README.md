@@ -214,9 +214,9 @@ The later "REFINEMENT" block in `styles.css` sets the final look: Archivo (self-
 
 ## Current design ("mix")
 
-The last block of `styles.css` ("MIX") sets the look of the whole site: light concrete ground, dark photo sections, black header and footer, Instrument Sans (self-hosted, `fonts/instrument-*.woff2`), red for actions and blue from the stripes.
+The last block of `styles.css` ("MIX") sets the look of the whole site: black ground, red-to-black sections (class `rd` on the section), black header and footer, Instrument Sans (self-hosted, `fonts/instrument-*.woff2`), red for actions and blue from the stripes.
 
-- `.mx-*` classes belong to the home page. `.mx-cv` is the curved shoulder between a light and a dark section: `ul`/`ur`/`dl` = position, `k`/`l` = dark or light, `in` = drawn inside the section.
-- Colours come from `--bg`, `--ink`, `--muted` and `--line`. The page is light by default; dark components set the same variables again in one rule.
+- `.mx-*` classes belong to the home page. `.mx-cv` is the curved shoulder between a black and a red section: `ul`/`ur`/`dl` = position, `k`/`r` = black or red, `in` = drawn inside the section.
+- Colours come from `--bg`, `--ink`, `--muted` and `--line`. The page is black by default; `.rd` sets them again for the red sections. `r` on a `.mx-cv` curve means red.
 - The home hero car rolls along its stripes on scroll (`data-mx-hero` in `main.js`). There are no scroll fade-ins.
 - The earlier home sections (360 spin, Demon drive-in, stripes, process) were removed from the page. Their frames (`images/spin-orbit`, `drive-dark`, `stripes-studio`), CSS and JS are still in the repository.
