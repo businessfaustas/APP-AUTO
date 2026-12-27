@@ -2902,3 +2902,15 @@ body:has(.nf-main) { --bg: #0B0C0E; --ink: #F6F6F6; --muted: #B3B5BD; background
 .ec-order ol { list-style: none; counter-reset: s; padding: 0; margin: 36px 0 34px; display: grid; gap: 26px; } .ec-order li { counter-increment: s; border-top: 1px solid rgba(11,11,12,.3); padding-top: 16px; } .ec-order li h3::before { content: counter(s) ". "; } .ec-order li p { margin-top: 8px; font-size: 17px; }
 @media (min-width: 900px) { .ec-two { grid-template-columns: 1fr 1fr; gap: 7vw; } .ec-read { grid-template-columns: 1fr 1fr; gap: 6vw; align-items: center; } .ec-order ol { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (min-width: 1081px) { .nav-list { gap: 24px; } .nav-list a { white-space: nowrap; } } @media (min-width: 1081px) and (max-width: 1400px) { .site-header .tel { display: none; } .nav-list { gap: 18px; } .nav-list a { font-size: 16px; } }
+
+/* home service boxes: photo on top, text under it */
+.mx-boxes a { --ph: 170px; display: block; min-height: 0; padding: calc(var(--ph) + 12px) 22px 22px 30px; }
+.mx-boxes a::before { z-index: -3; }
+.mx-boxes img { position: absolute; left: 1px; right: 1px; top: 1px; z-index: -2; width: calc(100% - 2px); height: var(--ph); object-fit: cover; clip-path: polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 0 100%); transition: filter 300ms; }
+.mx-boxes a::after { content: ""; position: absolute; left: 1px; right: 1px; top: calc(var(--ph) - 55px); height: 58px; z-index: -1; background: linear-gradient(transparent, #101116); }
+.mx-boxes a:hover::after { background: linear-gradient(transparent, #262932); }
+.mx-boxes a:hover img { filter: brightness(1.18); }
+.mx-boxes span { margin-top: 5px; color: #D5D6DB; }
+.mx-boxes li:nth-child(1) img { object-position: 50% 58%; } .mx-boxes li:nth-child(2) img { object-position: 50% 55%; } .mx-boxes li:nth-child(3) img { object-position: 40% 60%; } .mx-boxes li:nth-child(4) img { object-position: 50% 50%; } .mx-boxes li:nth-child(5) img { object-position: 50% 51%; } .mx-boxes li:nth-child(6) img { object-position: 50% 64%; }
+@media (min-width: 900px) { .mx-boxes a { padding: calc(var(--ph) + 10px) 20px 20px 28px; } .mx-pr { bottom: 116px; } }
+@media (min-width: 900px) and (max-width: 1240px) { .mx-boxes a { --ph: 130px; } }
