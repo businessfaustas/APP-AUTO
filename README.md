@@ -214,7 +214,7 @@ The later "REFINEMENT" block in `styles.css` sets the final look: Archivo (self-
 
 ## Current design ("mix")
 
-The last block of `styles.css` ("MIX") sets the look of the whole site: black ground, red-to-black sections (class `rd` on the section), black header and footer, Instrument Sans (self-hosted, `fonts/instrument-*.woff2`), red for actions and blue from the stripes.
+The last block of `styles.css` ("MIX") sets the look of the whole site: black ground, red-to-black sections (class `rd` on the section), black header and footer, Instrument Sans (self-hosted, `fonts/instrument-*.woff2`), page headings in Outfit Black (`fonts/outfit-black.woff2`), red for actions and blue from the stripes.
 
 - `.mx-*` classes belong to the home page. `.mx-cv` is the curved shoulder between a black and a red section: `ul`/`ur`/`dl` = position, `k`/`r` = black or red, `in` = drawn inside the section.
 - Colours come from `--bg`, `--ink`, `--muted` and `--line`. The page is black by default; `.rd` sets them again for the red sections. `r` on a `.mx-cv` curve means red.

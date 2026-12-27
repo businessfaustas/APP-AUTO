@@ -2941,3 +2941,10 @@ section:has(> .mx-cv) { position: relative; overflow-y: visible; }
 .ab-say-t .w { color: #fff !important; }
 .paper.rd, .paper.rd p, .paper.rd h3, .paper.rd .h3 { color: #fff !important; } .paper.rd .step-num { color: #FFC9CB !important; -webkit-text-stroke: 0; }
 .ct-steps::before, .ct-steps::after { display: none !important; }
+
+/* page headings: heavy geometric cut, letters almost touching */
+@font-face { font-family: "AP Hero"; src: url("fonts/outfit-black.woff2") format("woff2"); font-weight: 900; font-display: swap; }
+.h1, .mx-h1 { font-family: "AP Hero", "Arial Black", Arial, sans-serif; font-weight: 900; letter-spacing: -.05em; word-spacing: .08em; line-height: 1.06; -webkit-text-stroke: .008em currentColor; paint-order: stroke fill; }
+.h1 { font-size: clamp(2.35rem, 1rem + 4.7vw, 5.4rem); }
+.mx-h1 { font-size: min(13vw, 6.4rem); }
+@media (min-width: 900px) { .mx-h1 { font-size: clamp(3.3rem, 6.2vw, 5.9rem); } }
