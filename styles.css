@@ -2914,3 +2914,12 @@ body:has(.nf-main) { --bg: #0B0C0E; --ink: #F6F6F6; --muted: #B3B5BD; background
 .mx-boxes li:nth-child(1) img { object-position: 50% 58%; } .mx-boxes li:nth-child(2) img { object-position: 50% 55%; } .mx-boxes li:nth-child(3) img { object-position: 40% 60%; } .mx-boxes li:nth-child(4) img { object-position: 50% 50%; } .mx-boxes li:nth-child(5) img { object-position: 50% 51%; } .mx-boxes li:nth-child(6) img { object-position: 50% 64%; }
 @media (min-width: 900px) { .mx-boxes a { padding: calc(var(--ph) + 10px) 20px 20px 28px; } .mx-pr { bottom: 116px; } }
 @media (min-width: 900px) and (max-width: 1240px) { .mx-boxes a { --ph: 130px; } }
+
+/* emblem catalogue: red fading into black, curved edge into a black product area */
+.shop-hero, .shop-hero ~ .shop { --bg: #0B0C0E; --ink: #F6F6F6; --muted: #B3B5BD; --surface: #16171B; --line: rgba(255,255,255,.22); --edge: rgba(255,255,255,.22); color: #fff; }
+.page-hero.shop-hero { border: 0; background: linear-gradient(108deg, #D9131A 0%, #B80E14 34%, #6A0B0F 66%, #38080B 88%, #2B0709 100%); padding-bottom: calc(var(--tab) + clamp(44px, 5vw, 76px)); }
+.shop-hero .lede, .shop-hero .muted, .shop-hero small, .shop-hero p { color: #FFECEC; } .shop-hero .shop-steps b { color: #fff; }
+.shop-hero ~ .shop { position: relative; background: var(--dk); overflow: visible; padding-top: 24px; }
+.shop-hero ~ .shop .eyebrow { color: #D5D6DB; }
+.shop-hero ~ .shop .shop-card { background: #15161A; border: 1px solid rgba(255,255,255,.16); }
+.shop-steps li { align-content: start; }
