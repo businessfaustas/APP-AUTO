@@ -212,6 +212,10 @@ The current look is the last block in `styles.css` ("REDESIGN"): red light-box s
 
 The later "REFINEMENT" block in `styles.css` sets the final look: Archivo (self-hosted in `fonts/`, OFL licence; wide cut for headings, normal for text), straight edges, no drawn icons. The header uses `images/logo-word.webp` next to the AP symbol.
 
+## Business vehicles
+
+`services/business-branding.html` (lt, en) is the seventh service: names, initials and logos on shop and company vehicles. It also has its own section on the home page (`.biz`).
+
 ## Current design ("mix")
 
 The last block of `styles.css` ("MIX") sets the look of the whole site: black ground, red-to-black sections (class `rd` on the section), black header and footer, Instrument Sans (self-hosted, `fonts/instrument-*.woff2`), page headings in Outfit Black (`fonts/outfit-black.woff2`), red for actions and blue from the stripes.
