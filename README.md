@@ -219,4 +219,4 @@ The last block of `styles.css` ("MIX") sets the look of the whole site: black gr
 - `.mx-*` classes belong to the home page. `.mx-cv` is the curved shoulder between a black and a red section: `ul`/`ur`/`dl` = position, `k`/`r` = black or red, `in` = drawn inside the section.
 - Colours come from `--bg`, `--ink`, `--muted` and `--line`. The page is black by default; `.rd` sets them again for the red sections. `r` on a `.mx-cv` curve means red.
 - The home hero car rolls along its stripes on scroll (`data-mx-hero` in `main.js`). There are no scroll fade-ins.
-- The earlier home sections (360 spin, Demon drive-in, stripes, process) were removed from the page. Their frames (`images/spin-orbit`, `drive-dark`, `stripes-studio`), CSS and JS are still in the repository.
+- The 360 Mustang (`.spin`, frames in `images/spin-orbit`) sits after the services. The Demon drive-in, stripes and process sections were removed from the page; their frames, CSS and JS are still in the repository.

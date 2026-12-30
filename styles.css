@@ -2948,3 +2948,12 @@ section:has(> .mx-cv) { position: relative; overflow-y: visible; }
 .h1 { font-size: clamp(2.35rem, 1rem + 4.7vw, 5.4rem); }
 .mx-h1 { font-size: min(13vw, 6.4rem); }
 @media (min-width: 900px) { .mx-h1 { font-size: clamp(3.3rem, 6.2vw, 5.9rem); } }
+
+/* home: the Mustang that turns as you scroll. Sits in the black run after the services. */
+.spin { padding-bottom: var(--tab); background: var(--dk); }
+.spin-sticky { background: radial-gradient(ellipse 55% 36% at 50% 55%, rgba(207,17,24,.34), transparent 75%); }
+@media (max-width: 899px) { .spin-canvas { width: 112% !important; } }
+@media (min-width: 900px) { .spin-canvas { width: min(140%, calc((100svh - 330px) * 16 / 9 * 1.12)) !important; } }
+.spin-notes li > span:last-child { display: none; }
+.spin .h2 { font-size: clamp(2.3rem, 1.3rem + 3vw, 4.4rem); }
+.spin-ring { display: none; }
