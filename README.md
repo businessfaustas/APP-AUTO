@@ -224,3 +224,5 @@ The last block of `styles.css` ("MIX") sets the look of the whole site: black gr
 - Colours come from `--bg`, `--ink`, `--muted` and `--line`. The page is black by default; `.rd` sets them again for the red sections. `r` on a `.mx-cv` curve means red.
 - The home hero car rolls along its stripes on scroll (`data-mx-hero` in `main.js`). There are no scroll fade-ins.
 - The 360 Mustang (`.spin`, frames in `images/spin-orbit`) sits after the services. The Demon drive-in, stripes and process sections were removed from the page; their frames, CSS and JS are still in the repository.
+
+**Replacing a photo:** `_headers` caches `/images/*` for a year, so overwriting a file under the same name is not enough — change its `?v=` in every page that links it (or use a new file name).
