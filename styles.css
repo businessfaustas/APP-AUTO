@@ -2973,3 +2973,9 @@ section:has(> .mx-cv) { position: relative; overflow-y: visible; }
 .sx.biz-hero .sx-pic { position: absolute; top: 0; right: 0; left: auto; width: 100%; height: 56%; object-fit: cover; object-position: 50% 62%; -webkit-mask: linear-gradient(#000 70%, transparent); mask: linear-gradient(#000 70%, transparent); }
 @media (min-width: 1200px) { .sx.biz-hero .sx-pic { width: 68%; height: 100%; object-position: 58% 100%; -webkit-mask: linear-gradient(90deg, transparent, #000 34%); mask: linear-gradient(90deg, transparent, #000 34%); } }
 @media (min-width: 700px) and (max-width: 1199px) { .sx.biz-hero { min-height: 900px; } }
+
+/* portrait truck photos sit side by side in the business gallery */
+.biz-gal img.tall { aspect-ratio: 3 / 4; }
+/* tall trucks and lettering keep their whole frame */
+.job-dialog-media .pic.tall { aspect-ratio: 3 / 4; max-height: 62svh; width: auto; height: auto; justify-self: start; }
+.job .pic.whole { object-fit: contain; }
